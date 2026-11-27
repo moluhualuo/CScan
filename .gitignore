@@ -1,0 +1,30 @@
+# Compiled artifacts and local portable tools
+/build/*.exe
+/build/*.pdb
+/.tools/
+
+# Local scan results can contain private paths and process names
+/reports/
+/shots/
+/archive/
+/*.out
+/*.log
+
+# Editor and assistant state
+/.workbuddy-ai/
+/.codex/
+/.agents/
+/.aws/
+/.vs/
+/.idea/
+*.user
+*.suo
+*.bak
+
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
